@@ -1,7 +1,6 @@
-import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
-import datetime 
+ 
 
 # Budget Monitoring Application
 class BudgetMonitor:
@@ -151,3 +150,4 @@ if __name__ == "__main__":
     
     # Save data
     monitor.save_to_csv()
+
